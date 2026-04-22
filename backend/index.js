@@ -66,12 +66,12 @@ app.use('/api', productRoutes);
 app.use('/api', paymentRoutes);
 
 // Serve i file statici dalla cartella 'dist'
-app.use(express.static(path.join(__dirname, 'dist')));
+// app.use(express.static(path.join(__dirname, 'dist')));
 
 // Fallback per tutte le altre richieste (SPA)
-app.get('*', (req, res) => {
-    res.sendFile(path.resolve(__dirname, 'dist', 'index.html'));
-});
+// app.get('*', (req, res) => {
+//     res.sendFile(path.resolve(__dirname, 'dist', 'index.html'));
+// });
 
 // handle 404
 app.use('*', (req, res) => {
