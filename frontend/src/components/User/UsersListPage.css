@@ -1,0 +1,118 @@
+.users-list-page {
+    max-width: var(--container-max);
+    margin: var(--space-2xl) auto;
+    padding: 0 var(--container-padding);
+}
+
+.users-list-page h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-xl);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+thead {
+    background-color: var(--color-brand-dark);
+}
+
+th {
+    color: var(--color-text-inverse);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    padding: var(--space-md) var(--space-lg);
+    text-align: left;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+td {
+    padding: var(--space-md) var(--space-lg);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    border-bottom: 1px solid var(--color-border);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: var(--color-surface-alt);
+}
+
+th:nth-child(1), td:nth-child(1) { width: 30%; }
+th:nth-child(2), td:nth-child(2) { width: 30%; }
+th:nth-child(3), td:nth-child(3) { width: 15%; }
+th:nth-child(4), td:nth-child(4) { width: 25%; text-align: center; }
+
+/* Role badge */
+.role-badge {
+    display: inline-block;
+    padding: var(--space-2xs) var(--space-sm);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.role-badge.admin {
+    background-color: rgba(255, 153, 0, 0.15);
+    color: var(--color-brand-accent);
+}
+
+.role-badge.user {
+    background-color: rgba(0, 123, 255, 0.1);
+    color: var(--color-info);
+}
+
+/* UpdateUserRole inline controls */
+.update-role {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+}
+
+.update-role select {
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-family);
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+}
+
+.update-role button {
+    padding: var(--space-xs) var(--space-md);
+    background-color: var(--color-brand-dark);
+    color: var(--color-text-inverse);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+    width: auto;
+}
+
+.update-role button:hover {
+    background-color: var(--color-brand-accent);
+    color: var(--color-brand-dark);
+}
+
+.update-role button:disabled {
+    background-color: var(--color-border);
+    cursor: not-allowed;
+}
+

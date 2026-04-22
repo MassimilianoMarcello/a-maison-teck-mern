@@ -1,0 +1,206 @@
+
+
+.discounted-products {
+  background: linear-gradient(135deg, var(--color-brand-dark) 0%, #2e2d3d 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  overflow: hidden;
+}
+
+.deals-layout {
+  display: flex;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.deals-promo {
+  flex: 0 0 220px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  color: var(--color-text-inverse);
+}
+
+.deals-tag {
+  display: inline-block;
+  background-color: var(--color-brand-accent);
+  color: var(--color-brand-dark);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  padding: var(--space-2xs) var(--space-xs);
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+.deals-promo .deals-title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-inverse);
+  line-height: var(--line-height-tight);
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.deals-promo p {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.7);
+  line-height: var(--line-height-relaxed);
+}
+
+.deals-carousel-wrapper {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+
+.deals-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-md);
+  padding: var(--space-xs) var(--space-2xs);
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.deals-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  flex: 0 0 240px;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  background-color: var(--color-brand-accent);
+  color: var(--color-brand-dark);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+  box-shadow: var(--shadow-md);
+  z-index: var(--z-base);
+  line-height: 1;
+}
+
+.carousel-button:hover {
+  background-color: #fff;
+  box-shadow: var(--shadow-lg);
+}
+
+.carousel-button.left  { left: -18px; }
+.carousel-button.right { right: -18px; }
+
+/* legacy — kept for reference, no longer used */
+.discounted-products h1 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-xl);
+}
+
+/* ---- Best deals: hero layout ---- */
+.best-deals-main-container {
+  display: flex;
+  gap: var(--space-xl);
+  align-items: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.texts-container {
+  flex: 0 0 280px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.texts-container h1 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+}
+
+.texts-container p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+}
+
+.best-deals-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+/* ---- Other deals carousel ---- */
+.discounted-products h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-xs);
+  border-bottom: 3px solid var(--color-brand-accent);
+  display: inline-block;
+}
+
+.carousel-container {
+  position: relative;
+  padding: 0 var(--space-3xl);
+}
+
+.other-deals-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-md);
+  padding: var(--space-xs) var(--space-2xs);
+  scroll-behavior: smooth;
+}
+
+.other-deals-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-item {
+  flex: 0 0 260px;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background-color: var(--color-brand-dark);
+  color: var(--color-text-inverse);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-size: var(--font-size-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+  box-shadow: var(--shadow-md);
+  z-index: var(--z-base);
+}
+
+.carousel-button:hover {
+  background-color: var(--color-brand-accent);
+  color: var(--color-brand-dark);
+  box-shadow: var(--shadow-lg);
+}
+
+.carousel-button.left  { left: 0; }
+.carousel-button.right { right: 0; }
+.carousel-button.right { right: 0; }

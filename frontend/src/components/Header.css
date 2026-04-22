@@ -1,0 +1,19 @@
+.header {
+    background-color: var(--color-brand-dark);
+    border-bottom: 2px solid var(--color-brand-accent);
+}
+
+.header-inner {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: var(--space-sm) var(--container-padding);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-logo {
+    height: 64px;
+    width: auto;
+    object-fit: contain;
+}

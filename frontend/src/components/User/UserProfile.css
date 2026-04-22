@@ -1,0 +1,55 @@
+.user-profile {
+    max-width: 560px;
+    margin: var(--space-2xl) auto;
+    padding: var(--space-xl);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.user-profile h1 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-sm);
+    border-bottom: 2px solid var(--color-brand-accent);
+}
+
+.user-profile p {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.user-profile p:last-of-type {
+    border-bottom: none;
+}
+
+.user-profile strong {
+    color: var(--color-text-primary);
+    font-weight: var(--font-weight-semibold);
+    min-width: 110px;
+}
+
+.user-profile button {
+    margin-top: var(--space-lg);
+    padding: var(--space-sm) var(--space-xl);
+    background-color: var(--color-brand-accent);
+    color: var(--color-brand-dark);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.user-profile button:hover {
+    background-color: var(--color-brand-accent-hover);
+    box-shadow: var(--shadow-md);
+}

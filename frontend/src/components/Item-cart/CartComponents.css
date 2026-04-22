@@ -1,0 +1,229 @@
+/* ---- Cart page wrapper ---- */
+.cartpage {
+    max-width: 900px;
+    margin: var(--space-2xl) auto;
+    padding: 0 var(--container-padding);
+}
+
+.cartpage h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-sm);
+    border-bottom: 3px solid var(--color-brand-accent);
+    display: inline-block;
+}
+
+/* ---- Cart table ---- */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--space-xl);
+}
+
+.cart-table thead {
+    background-color: var(--color-brand-dark);
+}
+
+.cart-table th {
+    color: var(--color-text-inverse);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    padding: var(--space-md) var(--space-lg);
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.cart-table td {
+    padding: var(--space-md) var(--space-lg);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: middle;
+}
+
+.cart-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.cart-table tbody tr:hover {
+    background-color: var(--color-surface-alt);
+}
+
+.cart-table tfoot td {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    border-top: 2px solid var(--color-border);
+    padding: var(--space-md) var(--space-lg);
+}
+
+/* ---- Quantity input ---- */
+.cart-table input[type="number"] {
+    width: 64px;
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-family: var(--font-family);
+    text-align: center;
+}
+
+.cart-table input[type="number"]:focus {
+    outline: none;
+    border-color: var(--color-brand-accent);
+    box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.15);
+}
+
+/* ---- Delete button ---- */
+.btn-delete {
+    padding: var(--space-xs) var(--space-sm);
+    background-color: transparent;
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+    width: auto;
+}
+
+.btn-delete:hover {
+    background-color: var(--color-danger);
+    color: var(--color-text-inverse);
+}
+
+/* ---- Cart summary ---- */
+.cart-summary {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.cart-summary-total {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.cart-summary-total span {
+    color: var(--color-danger);
+}
+
+/* ---- Stripe card element ---- */
+.stripe-card-wrapper {
+    padding: var(--space-md);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-brand-dark);
+}
+
+.StripeElement {
+    padding: var(--space-sm);
+}
+
+/* ---- Checkout button ---- */
+.btn-checkout {
+    width: 100%;
+    padding: var(--space-md);
+    background-color: var(--color-brand-accent);
+    color: var(--color-brand-dark);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.btn-checkout:hover {
+    background-color: var(--color-brand-accent-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-checkout:disabled {
+    background-color: var(--color-border);
+    color: var(--color-text-muted);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* ---- Empty cart ---- */
+.empty-cart {
+    text-align: center;
+    font-size: var(--font-size-lg);
+    color: var(--color-text-muted);
+    padding: var(--space-3xl) 0;
+}
+
+/* ---- Success page ---- */
+.success-page {
+    max-width: 700px;
+    margin: var(--space-2xl) auto;
+    padding: var(--space-xl);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+}
+
+.success-page h1 {
+    color: var(--color-success);
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-sm);
+}
+
+.success-page h2 {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-xl);
+    border: none;
+    display: block;
+}
+
+.success-page h3 {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-lg);
+    font-weight: var(--font-weight-regular);
+}
+
+.success-page .btn-home {
+    display: inline-block;
+    margin-top: var(--space-xl);
+    padding: var(--space-sm) var(--space-xl);
+    background-color: var(--color-brand-accent);
+    color: var(--color-brand-dark);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    font-family: var(--font-family);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+    width: auto;
+}
+
+.success-page .btn-home:hover {
+    background-color: var(--color-brand-accent-hover);
+    box-shadow: var(--shadow-md);
+}
